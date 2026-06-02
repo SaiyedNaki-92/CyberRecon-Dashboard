@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OSINT Intelligence Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<nav>
+
+<div class="logo">
+🛡 OSINT Toolkit
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="pages/tools.html">Tools</a></li>
+<li><a href="pages/geolocation.html">Geo Location</a></li>
+<li><a href="pages/domain.html">Domain Lookup</a></li>
+<li><a href="pages/resources.html">Resources</a></li>
+<li><a href="pages/about.html">About</a></li>
+<li><a href="pages/contact.html">Contact</a></li>
+</ul>
+
+<div class="nav-right">
+<div id="clock"></div>
+<button id="themeBtn">🌙</button>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h4>Cybersecurity • OSINT • Social Analysis</h4>
+
+<h1>Saiyed Naki Ahmed</h1>
+
+<p>
+Student at Indian Institute of Technology, Patna.
+Passionate about Open Source Intelligence (OSINT),
+Threat Intelligence, Digital Investigation,
+Cybersecurity and Modern Web Technologies.
+</p>
+
+<div class="hero-buttons">
+
+<a href="pages/tools.html" class="btn">
+Explore Dashboard
+</a>
+
+<a href="resume.pdf" class="btn">
+Resume
+</a>
+
+<a href="https://github.com/SaiyedNaki-92" target="_blank" class="btn secondary">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/saiyednaki" target="_blank" class="btn secondary">
+LinkedIn
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats-dashboard">
+
+<div class="stat-card">
+<h2 id="toolCounter">0</h2>
+<p>OSINT Tools</p>
+</div>
+
+<div class="stat-card">
+<h2>50+</h2>
+<p>Resources</p>
+</div>
+
+<div class="stat-card">
+<h2>15+</h2>
+<p>Categories</p>
+</div>
+
+<div class="stat-card">
+<h2>24/7</h2>
+<p>Access</p>
+</div>
+
+</section>
+
+<section class="quick-actions">
+
+<h2>Quick Actions</h2>
+
+<a href="pages/geolocation.html" class="btn">
+IP Lookup
+</a>
+
+<a href="pages/domain.html" class="btn">
+Domain Lookup
+</a>
+
+<a href="pages/tools.html" class="btn">
+OSINT Tools
+</a>
+
+</section>
+
+<section class="dashboard-map">
+
+<h2>Global Intelligence Map</h2>
+
+<div id="map"></div>
+
+</section>
+
+<section class="threat-feed">
+
+<h2 style="text-align:center;">
+Threat Intelligence Feed
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Malware Analysis</h3>
+<p>Latest malware research resources.</p>
+</div>
+
+<div class="card">
+<h3>OSINT Research</h3>
+<p>Investigation methodologies and intelligence gathering.</p>
+</div>
+
+<div class="card">
+<h3>Threat Reports</h3>
+<p>Cyber threat intelligence and security updates.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="quote-box">
+
+<h2>Live Intelligence Feed</h2>
+
+<p id="quote"></p>
+
+</section>
+
+<section>
+
+<h2 style="text-align:center;margin-top:40px;">
+Featured Intelligence Tools
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>VirusTotal</h3>
+<p>File and URL Analysis</p>
+</div>
+
+<div class="card">
+<h3>Shodan</h3>
+<p>Internet Device Search</p>
+</div>
+
+<div class="card">
+<h3>AbuseIPDB</h3>
+<p>IP Reputation Intelligence</p>
+</div>
+
+<div class="card">
+<h3>Censys</h3>
+<p>Internet Asset Discovery</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="profile">
+
+<div class="profile-card">
+
+<h2>About Developer</h2>
+
+<p>Saiyed Naki Ahmed</p>
+
+<p>Indian Institute of Technology, Patna</p>
+
+<p>
+Cybersecurity Enthusiast • OSINT Researcher • Soc Analysis
+</p>
+
+<div class="social-links">
+
+<a href="https://github.com/SaiyedNaki-92" target="_blank">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/saiyednaki" target="_blank">
+LinkedIn
+</a>
+
+<a href="mailto:saiyednakiahmed@gmail.com">
+Email
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>OSINT Intelligence Dashboard</h3>
+
+<p>Developed by Saiyed Naki Ahmed</p>
+
+<p>Indian Institute of Technology, Patna</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<a href="resume.pdf" target="_blank" class="btn">
+    Resume
+</a>
